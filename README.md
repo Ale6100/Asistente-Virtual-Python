@@ -1,10 +1,12 @@
 # Asistente virtual con Python
 
-> Ahora impulsado con IA!
+> **Proyecto archivado:** Este proyecto ya no recibe actualizaciones y fue reemplazado por una versión reescrita desde cero en [Asistente-again](https://github.com/Ale6100/Asistente-again).
+>
+> **Nota de compatibilidad:** El código y el ejecutable usan el modelo `llama3-70b-8192` en la API de Groq, que fue dado de baja por el proveedor. Se conserva únicamente como archivo histórico.
 
-Bienvenido! este es mi primer asistente creado con Python. Hace un tiempo hice uno con JavaScript [aquí](https://github.com/Ale6100/Asistente-Virtual-JS.git) pero por las limitaciones de ese lenguaje no pude explotar su potencial.
+Bienvenido! este es mi primer asistente creado con Python. Hace un tiempo hice uno con JavaScript [aquí](https://github.com/Ale6100/Asistente-Virtual-JS) pero por las limitaciones de ese lenguaje no pude explotar su potencial.
 
-Mi objetivo con este proyecto es lograr que el asistente sea lo suficientemente útil como para que desees utilizarlo a diaro, sabiendo que lo puedes dejar encendido en segundo plano para que esté listo en cualquier momento que lo necesites.
+Mi objetivo con este proyecto es lograr que el asistente sea lo suficientemente útil como para que desees utilizarlo a diario, sabiendo que lo puedes dejar encendido en segundo plano para que esté listo en cualquier momento que lo necesites.
 
 `Nota 1`: Esto no es un Chat GPT con audio. La filosofía de este proyecto que inició en el 2020 es que el asistente pueda acatar pedidos de manera interactiva en tu computadora. Para más detalle ve la tabla que está más abajo.
 
@@ -14,15 +16,13 @@ Mi objetivo con este proyecto es lograr que el asistente sea lo suficientemente 
 
 ### Descarga ⬇️
 
-Si deseas obtener una copia local del asistente listo para usar, haz click [aquí](https://github.com/Ale6100/Asistente-Virtual-Python/raw/main/Asistente_virtual.rar). Te descargará una capreta comprimida en formato `.rar` llamada "Asistente_virtual" que tendrás que descomprimir.
-
-_Recuerda volver aquí de vez en cuando para asegurarte de tener siempre la última versión!_
+Si deseas obtener una copia local del asistente listo para usar, haz click [aquí](https://github.com/Ale6100/Asistente-Virtual-Python/raw/main/Asistente_virtual.rar). Te descargará una carpeta comprimida en formato `.rar` llamada "Asistente_virtual" que tendrás que descomprimir.
 
 ### Uso 📝
 
 1. Abre el archivo ejecutable Asistente_virtual dentro de la carpeta con su mismo nombre
 
-2. Si es la primera vez que lo abres tendrás que obtener tu Api Key gratuita de Groq e ingresarla en el campo correspondiente. Consíguela [aquí](https://console.groq.com/keys). Esta Api Key le proporciona al asistente virtual una inteligencia artificial. Anteriormente no era necesaria pero decidí implementarla para mejorar la experiencia del usuario.
+2. Si es la primera vez que lo abres tendrás que obtener tu Api Key gratuita de Groq e ingresarla en el campo correspondiente. Consíguela [aquí](https://console.groq.com/keys). Esta Api Key le proporciona al asistente virtual una inteligencia artificial.
 
 3. Presiona el botón `Iniciar asistente`
 
@@ -35,9 +35,9 @@ _Recuerda volver aquí de vez en cuando para asegurarte de tener siempre la últ
 
 5. Hazle un pedido! Considera que:
 
-    * Todas los pedidos deben iniciar con el nombre del asistente. Por defecto se llama "Okay" por simplicidad (puedes decir "Okey" también, ya que lo interpreta como "Okay"). Por ejemplo: `Okay, abrir Twitter`
+    * Todos los pedidos deben iniciar con el nombre del asistente. Por defecto se llama "Okay" por simplicidad (puedes decir "Okey" también, ya que lo interpreta como "Okay"). Por ejemplo: `Okay, abrir Twitter`
 
-    * Con un botón en la interfaz puedes activar y desactivar el **Modo conversacional** (de manera predeterminada viene desactivado), donde el asistente no acatará pedidos, si no que simplemente conversará sobre los temas que desees. Cuando hablas con este modo también es necesario iniciar con el nombre del asistente. Este botón estará habilitado únicamente cuando el asistente esté detenido.
+    * Con un botón en la interfaz puedes activar y desactivar el **Modo conversacional** (de manera predeterminada viene desactivado), donde el asistente no acatará pedidos, sino que simplemente conversará sobre los temas que desees. Cuando hablas con este modo también es necesario iniciar con el nombre del asistente. Este botón estará habilitado únicamente cuando el asistente esté detenido.
 
     * Con otro botón puedes activar y desactivar el **Modo discreto** (de manera predeterminada viene desactivado), donde el asistente no te responderá con voz, estará silenciado. Este botón estará habilitado únicamente cuando el asistente esté iniciado.
 
@@ -77,21 +77,15 @@ _Recuerda volver aquí de vez en cuando para asegurarte de tener siempre la últ
 | `ver código fuente` | Te redirige al código fuente del asistente | Okay, ver código fuente | ---
 | `temperatura` | Busca en google la info pedida sobre el clima | Okay, temperatura del fin de semana | ---
 
-Tiene varios activadores más pero sólo sirven para aumentar la interactividad
-
 También es posible hacerle varios pedidos al mismo tiempo!
 
 ### Limitaciones 🚨
 
-1. Está hecho para ser utilizado en windows
+1. A la hora de hacer un pedido debes ser claro y conciso, sin pausas
 
-2. A la hora de hacer un pedido debes ser claro y conciso, sin pausas
+2. Se necesita conexión activa a internet para que funcione el reconocedor de voz y la IA. En caso de que se desconecte, tratará de reconectarse un par de veces
 
-3. Se necesita conexión activa a internet para que funcione el reconocedor de voz y la IA. En caso de que se desconecte, tratará de reconectarse un par de veces
-
-4. Si suspendés la computadora y la volvés a encender, el asistente dejará de funcionar como máximo 60 segudos, luego volverá a estar disponible
-
-5. Dado que utilizo Llama 3 (una IA no muy avanzada), es natural que de vez en cuando no funcione como debería, incluso a veces puede inventarse datos. Sus memorias se reinician cada 100 escuchas para minimizar el margen de error, y la mayoría de las veces que se detectan respuestas inesperadas.
+3. Si suspendés la computadora y la volvés a encender, el asistente dejará de funcionar como máximo 60 segundos, luego volverá a estar disponible
 
 ## Guía para programadores 👨‍💻
 
@@ -123,14 +117,11 @@ A continuación, instala las dependencias con el comando
 pip install -r requirements.txt
 ```
 
-**Recuerda que debes activar el entorno virtual siempre que desees usarlo**
-
 ### Modificación 🛠️
 
 Si deseas modificar al asistente, considera que:
 
 * Los archivos relevantes a tener en cuenta en todo momento son:
-  * Carpetas `dist` y `.venv` - Archivos compilados y entorno virtual. No las subo a GitHub porque te debes crear las tuyas.
   * [GUI.py](GUI.py) - Interfaz gráfica. Este es el archivo central, el que debe ser ejecutado para inicializar la aplicación
   * [/scripts/asistente_virtual.py](./scripts/asistente_virtual.py) - Lógica gruesa del asistente
   * Carpeta [scripts](./scripts) - Archivos python de apoyo
@@ -148,7 +139,7 @@ para compilar el proyecto en la carpeta dist. Asegúrate de haber eliminado (o v
 
 ### Despliegue 📦
 
-Podrás iniciar el asistente ejecutando [GUI.py](GUI.py) o abriendo el archivo compilado [dist/Asistente_virtual/Asistente_virtual.exe](/dist/Asistente_virtual/Asistente_virtual.exe) en caso de que lo tengas creado
+Podrás iniciar el asistente ejecutando [GUI.py](GUI.py) o abriendo el archivo compilado `dist/Asistente_virtual/Asistente_virtual.exe` en caso de que lo tengas creado
 
 ## Autor ✒️
 
